@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja</title>
+</head>
+<body>
+    <script>
+
+        const vl_compr = parseFloat(window.prompt("Informe o valor da compra: R$ "))
+
+        const desconto = vl_compr * 0.10
+        const pagamento_avista = vl_compr - desconto
+        const pagamento_parcel = vl_compr / 3
+
+        alert("Preço R$: " + vl_compr)
+        alert("À vista R$: " + pagamento_avista)
+        alert("3x de R$: " + pagamento_parcel)
+
+    </script>
+</body>
+</html>

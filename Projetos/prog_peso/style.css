@@ -1,0 +1,122 @@
+
+/* Configurações gerais da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Aparência do corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f3f6;
+    color: #333;
+    min-height: 100vh;
+
+    /* Centraliza o conteúdo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caixa principal */
+.container {
+    background-color: white;
+    width: 90%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+
+    /* Sombra ao redor do formulário */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    color: #243b55;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+/* Texto de descrição */
+.descricao {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* Campos e textos do formulário */
+form label,
+.titulo-sexo {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Campos de texto e número */
+form input[type="text"],
+form input[type="number"] {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Opções de sexo */
+.opcoes-sexo {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+/* Alinhamento dos botões de opção */
+.opcoes-sexo label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+/* Área dos botões */
+.botoes {
+    display: flex;
+    gap: 10px;
+}
+
+/* Estilo dos botões */
+.botoes input {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Botão calcular */
+input[type="submit"] {
+    background-color: #243b55;
+    color: white;
+}
+
+/* Botão limpar */
+input[type="reset"] {
+    background-color: #ddd;
+    color: #333;
+}
+
+/* Efeito ao passar o mouse */
+.botoes input:hover {
+    opacity: 0.8;
+}
+
+/* Resultado do cálculo */
+h3 {
+    margin-top: 25px;
+    text-align: center;
+    color: #18794e;
+    font-size: 18px;
+}
